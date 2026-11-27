@@ -60,36 +60,41 @@ body {
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
+/*Bottom text */
 
+.adress, .intro {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 300px 1fr;  /* Left column for image, right column for text */
+  column-gap: 20px;                  
+  align-items: start;                 
+  background-color: rgb(218, 247, 250);
+  border: 2px solid #ef5f2a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
 
 .intro {
-  grid-column: 1/-1;
   grid-row: 4;
-  padding-left:15px;
-  padding-right:15px;
-  border:2px solid #ef5f2a;
-  padding:10px;
-  border-radius:10px;
-  background-color: rgb(218, 247, 250);
 }
 
-.about {
-  grid-column: 1/-1;
+.adress {
   grid-row: 5;
-  border:2px solid #ef5f2a;
-  padding:10px;
-  border-radius:10px;
-  background-color: white;
 }
 
-.goals {
-  grid-column: 1/-1;
-  grid-row: 6;
-  border:2px solid #ef5f2a;
-  padding:10px;
-  border-radius:10px;
-  background-color: white;
+.adress img, .intro img {
+  width: 300px;
+  grid-column: 1;                     
+  grid-row: 1 / span 5;              
 }
+
+.adress h3, .intro h3,
+.adress p, .intro p {
+  grid-column: 2;                   
+  margin-top: 0;                      
+}
+
 
 /*Footer*/
 
@@ -240,19 +245,26 @@ body{
   size:50%;
 }
 
+.adress img, .intro img {
+  width: 280px;
+  grid-column: 1;                                
+}
+
+.adress, .intro {
+  column-gap: 10px;                  
+  padding: 10px;
+}
+
+.adress h3, .intro h3,
+.adress p, .intro p {                  
+  margin-right: 20px;  
+  margin-left:20px;                    
+}
+  
+
 }
 
     /*phone width */
-
-@media (max-width: 1023px){
-    aside {
-        width: 20%;
-    }
-    section {
-        width:100%;
-        order:2;
-    }
-}
 
 @media (max-width: 767px){
     aside, section {
@@ -276,4 +288,19 @@ body{
     padding-left:10px;
   }
 
+  .adress img, .intro img {
+  width: 250px;
+  grid-column: 1;                                
+}
+
+.adress, .intro {
+  column-gap: 5px;                  
+}
+
+.adress h3, .intro h3,
+.adress p, .intro p {                  
+  margin-right: 20px;  
+  margin-left:-20px;                    
+}
+  
 }
