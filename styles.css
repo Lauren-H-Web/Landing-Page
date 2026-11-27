@@ -10,7 +10,7 @@ body {
 
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 3rem 3rem;
+  gap: 2rem 3rem;
   align-items: start;
 }
 
@@ -34,34 +34,33 @@ body {
   height:120px;
 }
 
+    /*div event*/
 .event {
   grid-column: 1/-1;
   grid-row: 2;
   border:2px solid #ef5f2a;
-  padding:10px;
+  padding-right:40px;
+  padding-left:40px;
   border-radius:10px;
   background-color: white;
+  background-image: url(images/hands.jpg);
+  background-size: cover;
 }
 
-.hands img {
-  float: left;  
-  width: 300px;
-  margin-right: 15px;    
-  margin-bottom: 10px; 
-  margin-top: 10px;
-  border-radius:8px; 
+.event {
+  color:white;
+  justify-items: center;
+  text-align: center;
 }
 
-/*
-.pride img{
-  width:280px;
-  height:180px;
-  grid-column: 1;
-  grid-row: 3;
-  border:3px solid #ef5f2a;
-  padding:0;
-  border-radius:10px;
-} */
+.event h1 {
+  font-size:80px;
+  margin-top: 9px;
+  margin-bottom: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
 
 .intro {
   grid-column: 1/-1;
@@ -175,20 +174,29 @@ form#email input[type="submit"]:click {
 }
 
 /* Thank you message */
+
 #thanks{
-  width: 100%;
-  max-width: 480px; 
-  margin-top: 1rem;
-  margin-bottom: 1.25rem;
-  padding: 0.75rem 1rem;
-  font-size: 1.15rem;
+  grid-column: 1 / -1; 
+  grid-row: 3;
+  background-color:  #7de8dd; 
+  box-shadow: 0 0 0 100vmax  #7de8dd; 
+  clip-path: inset(0 -100vmax); 
+
+  border: none;
+  border-radius: 0;
+  padding: 2.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.4rem;
+}
+
+#thanks {
   text-align: center;
-  border-radius: 6px;
-  background-color: #7de8dd; 
 }
 
 .hidden {
-  display: none;
+  display: none !important;
 }
 
   /*@media */
@@ -203,10 +211,6 @@ form#email input[type="submit"]:click {
   p {
     font-size: 70%;
   }
- .pride img {
-  width:80%;
-  height:80%;
-}
 
 h2 {
   font-size:50%;
@@ -225,6 +229,11 @@ body{
 
 .event img {
   width:30%;
+}
+
+.event {
+   padding-right:10px;
+  padding-left:10px;
 }
 
 #email button {
@@ -262,5 +271,9 @@ body{
     width:50%;
   }
 
+  .event {
+    padding-right:10px;
+    padding-left:10px;
+  }
 
 }

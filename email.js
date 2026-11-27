@@ -11,7 +11,7 @@ const refreshButton = thankYouMessage.querySelector("button");
 refreshButton.addEventListener("click", function() {
     contactForm.reset();
     contactForm.style.display = "";
-    thankYouMessage.style.display = "none";
+    thankYouMessage.classList.add("hidden");
 });
 
 contactForm.addEventListener("submit", function(event) {
@@ -29,7 +29,7 @@ contactForm.addEventListener("submit", function(event) {
 
         contactForm.reset();
         contactForm.style.display = "none";
-        thankYouMessage.style.display = "block";
+        thankYouMessage.classList.remove("hidden");
     })
     .catch(function(error) {
         console.error("FAILED...", error);
