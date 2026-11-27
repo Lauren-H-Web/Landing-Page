@@ -1,0 +1,266 @@
+/* Landing Page Styles */
+
+body {
+  font-family: Montserrat;
+  background-color: #fcf8f4;
+  color: #111;
+  margin: 0;
+  padding: 10px;
+  overflow-x: hidden;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3rem 3rem;
+  align-items: start;
+}
+
+/*div classes */
+
+.banner {
+  height: 100px;
+  width: 100%;              
+  grid-column: 1 /-1;      
+  grid-row: 1;
+  display: flex;            
+  justify-content: center;
+  align-items: center;
+  margin-top: 0px;
+  background-color: #f6d9bb;
+  clip-path: inset(0 -100vmax);      
+}
+
+.banner img {
+  width:120px;
+  height:120px;
+}
+
+.event {
+  grid-column: 1/-1;
+  grid-row: 2;
+  border:2px solid #ef5f2a;
+  padding:10px;
+  border-radius:10px;
+  background-color: white;
+}
+
+.hands img {
+  float: left;  
+  width: 300px;
+  margin-right: 15px;    
+  margin-bottom: 10px; 
+  margin-top: 10px;
+  border-radius:8px; 
+}
+
+/*
+.pride img{
+  width:280px;
+  height:180px;
+  grid-column: 1;
+  grid-row: 3;
+  border:3px solid #ef5f2a;
+  padding:0;
+  border-radius:10px;
+} */
+
+.intro {
+  grid-column: 1/-1;
+  grid-row: 4;
+  padding-left:15px;
+  padding-right:15px;
+  border:2px solid #ef5f2a;
+  padding:10px;
+  border-radius:10px;
+  background-color: rgb(218, 247, 250);
+}
+
+.about {
+  grid-column: 1/-1;
+  grid-row: 5;
+  border:2px solid #ef5f2a;
+  padding:10px;
+  border-radius:10px;
+  background-color: white;
+}
+
+.goals {
+  grid-column: 1/-1;
+  grid-row: 6;
+  border:2px solid #ef5f2a;
+  padding:10px;
+  border-radius:10px;
+  background-color: white;
+}
+
+/*Footer*/
+
+.footer {
+  background-color: #ef5f2a;
+  box-shadow: 0 0 0 100vmax #ef5f2a;
+  clip-path: inset(0 -100vmax);      
+  color: #ffffff;            
+  display: flex;            
+  justify-content: center;   
+  align-items: center;                 
+  gap: 20px;                 
+  padding: 25px 15px;   
+  grid-column: 1 / -1;
+  grid-row: 7;  
+}
+
+
+.footer p:hover {
+  text-decoration: underline;
+}
+
+.footer img {
+  width: 24px;    
+  height: 24px;
+}
+
+/*Form Styles */
+form#email {
+  grid-column: 1 / -1; 
+  grid-row: 3;
+  background-color:  #7de8dd; 
+  box-shadow: 0 0 0 100vmax  #7de8dd; 
+  clip-path: inset(0 -100vmax); 
+
+  border: none;
+  border-radius: 0;
+  padding: 2.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.4rem;
+}
+
+form#email br {
+  display: none;
+}
+
+form#email input[type="email"] {
+  width: 100%;
+  max-width: 480px; 
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  font-size: 1.15rem;
+  text-align: center;
+  border: 1.5px solid #111;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+form#email input[type="submit"] {
+  width: 100%;
+  max-width: 480px;
+  padding: 1.1rem 1rem;
+  font-size: 1.35rem;
+  background-color: #ef5f2a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form#email input[type="submit"]:hover {
+  background-color: #f08f53;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+form#email input[type="submit"]:click {
+  background-color: #f08f53;
+}
+
+/* Thank you message */
+#thanks{
+  width: 100%;
+  max-width: 480px; 
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  font-size: 1.15rem;
+  text-align: center;
+  border-radius: 6px;
+  background-color: #7de8dd; 
+}
+
+.hidden {
+  display: none;
+}
+
+  /*@media */
+
+    /*tablet/medium */
+  
+  @media (max-width: 1023px){
+    h2 {
+  font-size:70%;
+  }
+
+  p {
+    font-size: 70%;
+  }
+ .pride img {
+  width:80%;
+  height:80%;
+}
+
+h2 {
+  font-size:50%;
+}
+
+p{
+  font-size:50%;
+}
+
+body{
+   display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.event img {
+  width:30%;
+}
+
+#email button {
+  size:50%;
+}
+
+}
+
+    /*phone width */
+
+@media (max-width: 1023px){
+    aside {
+        width: 20%;
+    }
+    section {
+        width:100%;
+        order:2;
+    }
+}
+
+@media (max-width: 767px){
+    aside, section {
+        width:50%;
+    }
+    section {
+        order:2;
+
+    }
+
+    body {
+      margin:10px;
+    }
+
+    .event img {
+    width:50%;
+  }
+
+
+}
